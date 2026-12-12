@@ -1,13 +1,6 @@
-UPLOAD THESE TO SAME ROOT (not in folder):
-hero.mp4
-craft-1.mp4
-craft-2.mp4
-craft-3.mp4
-craft-4.mp4
-craft-5.mp4
-collection-jodhpuri.webp
-collection-indo-western.webp
-collection-kurta.webp
-
-Your existing photos (kurta-*.webp, hero-fabric.webp, sherwani.webp, logo.jpg) stay as-is - do NOT delete them.
-Upload ZIP contents -> Replace index.html, app.js, styles.css -> Wait 1-2 min
+BG VIDEO (Signature-style):
+- Hero BG: upload bg-video.mp4 to repo ROOT (or hero.mp4 also works)
+- Showcase BG: upload showcase-bg.mp4 to repo ROOT
+- Craft films: craft-1.mp4 to craft-5.mp4
+- Till you upload, hero-fabric.webp / kurta-model.webp photo shows.
+- Video must be: MP4, muted autoplay, vertical or horizontal, under 25MB for GitHub web upload.
